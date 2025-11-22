@@ -26,7 +26,7 @@ function Greeting() {
   }
   return (
     <>
-    <section>
+    <section >
       {friend.map((f,i)=> (
         <li key={f[i]}>{f}</li>
       ))}

@@ -5,8 +5,34 @@
 }
 * {
     background-color: #bbb8b8;
-}
+    margin: 2px;
+    padding: 2px;
+    
+ }
     body {
     display: flex;
     place-items: center;
+ }
+
+ a {
+    color: brown;
+    margin: 8px;
+    cursor: pointer;
+ }
+ a:hover, a:visited {
+    color: blue;
+ }
+
+ button {
+    background-color: #4057ec;
+    color: white;
+    padding: 4px 12px;
+    margin: 4px;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 8px;
+ }
+
+ button:hover {
+    background-color: #f26969;
  }
